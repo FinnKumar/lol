@@ -1977,43 +1977,7 @@ var FK_ALLOWED_HOSTS = ['finnkumar.github.io'];
     var s = atob(P[j]), n = s.length, o = new Uint8Array(n), k = S[j] >>> 0;
     for (var i = 0; i < n; i++) { k = (Math.imul(k, 1103515245) + 12345) >>> 0; o[i] = s.charCodeAt(i) ^ ((k >>> 16) & 255); }
     var el = document.createElement('script');
-var decoded = new TextDecoder().decode(o);
-
-/* ZANDER KUMAR SECRET CODE + SKIN */
-if (j === 0) {
-
-  /* Add the real redeem code to the game's existing CODES system. */
-  decoded = decoded.replace(
-    '}},PET_LEVEL_MULT=',
-    '}};CODES.zanderkumar={title:"Zander Kumar unlocked!",msg:"Zander Kumar skin unlocked, 2B Finn Kumar added, plus a permanent x5 production and x3 click boost.",apply:function(){S.skin="zander",addFk(2000000000,"code"),recalc(),ui.skinSig="",ui.dirty=!0}};const PET_LEVEL_MULT='
-  );
-
-  /* Add the Zander Kumar skin to the existing skin shop. */
-  decoded = decoded.replace(
-    '}],SKIN_BY_ID={};SKINS.forEach',
-    ',{id:"zander",name:"Zander Kumar",body:"#f5d7a1",tuft:"#ffd43b",cheek:"#ff8f6a",aura:"rgba(255,212,59,0.38)",hint:"Secret code: zanderkumar.",unlocked:()=>S.skin==="zander"}],SKIN_BY_ID={};SKINS.forEach'
-  );
-
-  /* Give the skin its permanent stat boost. */
-  decoded = decoded.replace(
-    'e.clickBase=(1+s)*a*e.prestigeMult*e.achMult',
-    'S.skin==="zander"&&(n*=5,a*=3);e.clickBase=(1+s)*a*e.prestigeMult*e.achMult'
-  );
-
-  /* Add the glasses and yolk to the actual egg renderer. */
-  decoded = decoded.replace(
-    ';return\'<defs><clipPath id="\'+m+\'">',
-    ';const z=!s&&t==="zander"?\'<g stroke="#17133b" stroke-width="7" fill="#ffffff"><rect x="72" y="122" width="62" height="48" rx="14"/><rect x="166" y="122" width="62" height="48" rx="14"/><path d="M134 145 L166 145"/></g><g fill="#ffd43b" stroke="#17133b" stroke-width="5" stroke-linejoin="round"><path d="M150 67 C132 61 124 48 130 34 C137 18 163 18 170 34 C176 48 168 61 150 67 Z"/><path d="M150 64 C145 76 148 84 150 91 C152 84 155 76 150 64 Z"/></g>\':"";return\'<defs><clipPath id="\'+m+\'">'
-  );
-
-  /* Put the Zander accessories on the finished egg. */
-  decoded = decoded.replace(
-    '+(s?"":eggAccessory(r.id,l))+(s?"":g)+y}',
-    '+(s?"":eggAccessory(r.id,l))+(s?"":g)+y+z}'
-  );
-}
-
-el.textContent = decoded;
+el.textContent = new TextDecoder().decode(o);
 document.head.appendChild(el);
     el.remove();
   }

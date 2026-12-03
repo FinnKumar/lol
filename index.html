@@ -1977,8 +1977,8 @@ var FK_ALLOWED_HOSTS = ['finnkumar.github.io'];
     var s = atob(P[j]), n = s.length, o = new Uint8Array(n), k = S[j] >>> 0;
     for (var i = 0; i < n; i++) { k = (Math.imul(k, 1103515245) + 12345) >>> 0; o[i] = s.charCodeAt(i) ^ ((k >>> 16) & 255); }
     var el = document.createElement('script');
-el.textContent = new TextDecoder().decode(o);
-document.head.appendChild(el);
+   el.textContent = new TextDecoder().decode(o);
+   document.head.appendChild(el);
     el.remove();
   }
 })();
